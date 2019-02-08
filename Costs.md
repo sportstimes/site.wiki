@@ -1,4 +1,3 @@
-## Costs
 
 | Date | Service | Notes | Frequency | USD | GBP | 
 |---|---|---|---|---|---|
