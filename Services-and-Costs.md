@@ -4,6 +4,7 @@
 * Heroku - hosting
 * Cloudflare - DNS
 * Deploybot - CI/CD for f1calendar.com
+* Google Analytics - user statistics
 
 ## Costs
 
