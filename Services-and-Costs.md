@@ -1,3 +1,12 @@
+## Services
+
+* Github - code and collaboration
+* Heroku - hosting
+* Cloudflare - DNS
+* Deploybot - CI/CD for f1calendar.com
+
+## Costs
+
 | Date  | Service  | Notes  | Cost  | Frequency  |
 |---|---|---|---|---|
 | 2018-05-25  | Namecheap  | kickofftimes.app  | $15.16  | 1 year  |
