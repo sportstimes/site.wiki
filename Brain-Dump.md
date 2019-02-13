@@ -79,3 +79,7 @@ Setup open roadmap with voting
 * Setup calendars for sports leagues
 * Partner with sports teams leagues
 * Native apps (iOS and Android)
+
+## Related links
+
+* [Open API Specification](https://github.com/OAI/OpenAPI-Specification)
